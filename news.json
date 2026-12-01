@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "1577092302227382412",
+      "type": "tiktok",
+      "title": "Mira el vídeo completo ahora. TikTok · Yulliana",
+      "body": " https://vt.tiktok.com/ZSsmfWuxn/",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577092302227382412.webp",
+      "author": "yulliana",
+      "date": "2026-11-30T22:41:45.809000+00:00",
+      "url": "https://vt.tiktok.com/ZSsmfWuxn/",
+      "featured": false,
+      "pinned": false
+    },
+    {
+      "id": "1577092141094674552",
+      "type": "tiktok",
+      "title": "Mira el vídeo completo ahora. TikTok · Yulliana",
+      "body": "https://vt.tiktok.com/ZSsmfEKca/",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577092141094674552.webp",
+      "author": "yulliana",
+      "date": "2026-11-30T22:41:07.392000+00:00",
+      "url": "https://vt.tiktok.com/ZSsmfEKca/",
+      "featured": false,
+      "pinned": false
+    },
+    {
+      "id": "1577088183026319463",
+      "type": "announcement",
+      "title": "🚀 ¡ESTAMOS DANDO UN GRAN PASO! LLEGÓ NUESTRO PROPIO LAUNCHER",
+      "body": "Estamos muy emocionados de presentarles algo en lo que hemos estado trabajando: nuestro propio launcher de PokeCraft Adventure. 💜\nUna nueva forma de entrar a la aventura, diseñada para que jugar sea mucho más fácil, rápido y cómodo.\nInstalarlo ya en el canal:\n✨ ¿Qué trae nuestro launcher?\n⚡ Descargas más rápidas\n🖱️ Inicia el juego con un solo clic\n🎨 Interfaz propia\n🔧 Instalación sencilla y sin complicaciones\nEsto es solo el comienzo de una nueva etapa para nuestro servidor. ¡Se vienen grandes cosas! 🔥💜\n¡Bienvenidos a una nueva era de PokeCraft Adventure! 🐉",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577088183026319463.webp",
+      "author": "yulliana",
+      "date": "2026-11-30T22:25:23.715000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
+      "id": "1577084582673522698",
+      "type": "tiktok",
+      "title": "Mira el vídeo completo ahora. TikTok · Yulliana",
+      "body": "¡Una nueva forma de entrar a Pokecraft Adventure ha llegado! 💜\nhttps://vt.tiktok.com/ZSsmydXq8/",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577084582673522698.webp",
+      "author": "yulliana",
+      "date": "2026-11-30T22:11:05.324000+00:00",
+      "url": "https://vt.tiktok.com/ZSsmydXq8/",
+      "featured": false,
+      "pinned": false
+    },
+    {
       "id": "1575784988564262932",
       "type": "store",
       "title": "🖤 ¡BLACK FRIDAY EN POKECRAFT ADVENTURE! 🛍️",
@@ -346,18 +394,6 @@
       "date": "2026-10-02T01:45:09.628000+00:00",
       "url": "",
       "featured": true,
-      "pinned": false
-    },
-    {
-      "id": "1555392572908900413",
-      "type": "announcement",
-      "title": "🎃🧙‍♀️ ¡LLEGÓ OCTUBRE A POKECRAFT ADVENTURE! 🦇✨",
-      "body": "El mes más terrorífico del año llega con una nueva temporada del ASCENSION PASS: HALLOWEEN 👻\n🧙‍♀️ Élytras con temática de bruja\n🎩 Sombreros exclusivos\n✨ Recompensas especiales durante todo el camino\n🔥 Y eso no es todo…\nAl completar el camino Prestige, ¡podrás desbloquear un POKÉMON EXCLUSIVO! 👀🎃",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1555392572908900413.webp",
-      "author": "yulliana",
-      "date": "2026-10-02T01:34:47.178000+00:00",
-      "url": "",
-      "featured": false,
       "pinned": false
     },
     {
