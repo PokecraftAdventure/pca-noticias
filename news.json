@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "1577768961548886109",
+      "type": "announcement",
+      "title": "🎮 ¡JUEGA, DIVIÉRTETE Y DESAFÍA A TUS AMIGOS! 🏓♟️",
+      "body": "¡La diversión llegó al Spawn de PokeCraft Adventure! 🎉\nAhora tienes nuevos espacios para entretenerte y poner a prueba tus habilidades:\n🎯 Pinball: demuestra tus reflejos y consigue la mejor puntuación.\n♟️ Ajedrez: reta a otros jugadores y demuestra tu estrategia.\n🏓 Ping Pong: desafía a tus amigos en una partida.\n✨ ¡Ya están disponibles en el Spawn!\n¿Aceptas el desafío? ¡Te esperamos dentro del juego! 💜",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577768961548886109.webp",
+      "author": "yulliana",
+      "date": "2026-12-02T19:30:33.963000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
+      "id": "1577761686704627792",
+      "type": "store",
+      "title": "ALAS DE SANTA",
+      "body": "## 🎁 ¿Dónde conseguirlas?\nPodrás obtener este exclusivo set en el **ASCENSION PASS, siguiendo el camino **Prestige**",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577761686704627792.webp",
+      "author": "yulliana",
+      "date": "2026-12-02T19:01:39.505000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
+      "id": "1577761045211127919",
+      "type": "announcement",
+      "title": "🎅🎄 ¡LA MAGIA DE LA NAVIDAD HA LLEGADO! 🎄✨",
+      "body": "🎁 ¡Una nueva temporada comienza en **PokeCraft Adventure**! El **Ascension Pass: NAVIDAD** ya está disponible.\nPrepárate para completar misiones, subir de nivel y conseguir recompensas exclusivas.\n🎅 Entre los premios especiales encontrarás la **Bolsa de Sombreros Navideña** y las increíbles **Alas de Santa**.\n🌟 Y si alcanzas el PRESTIGE, ¡te esperan recompensas aún más exclusivas!\n🎄 ¡La Navidad ha llegado a PokeCraft Adventure! ¿Estás listo para reclamar tus regalos?",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577761045211127919.webp",
+      "author": "yulliana",
+      "date": "2026-12-02T18:59:06.561000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
+      "id": "1577746956858564698",
+      "type": "store",
+      "title": "🛡️✨ ARMADURA POKÉMON DEL MES ✨🛡️ (ASCENSION PASS)",
+      "body": "## ❄️ ⛄ ¿Qué incluye?\n🛡️ Armadura de GLACEON\n🔸 Casco\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n🔸 Pechera\n🛡️ Armadura: +8\n💪 Dureza de armadura: +2.5\n🔸 Pantalones\n🛡️ Armadura: +6\n💪 Dureza de armadura: +2.5\n🔸 Botas\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n## 🎁 ¿Dónde conseguirla?\nPodrás obtener este exclusivo set en el **ASCENSION PASS**, siguiendo el camino **Prestige**.\n<:2827derpcharmander:1532192981765853336> ¡Equípate con el estilo de GLACEON y demuestra tu progreso mientras desbloqueas las recompensas del pase!",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577746956858564698.webp",
+      "author": "yulliana",
+      "date": "2026-12-02T18:03:07.636000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
+      "id": "1577746682786087098",
+      "type": "store",
+      "title": "🛡️✨ ARMADURA POKÉMON DEL MES (RANGOS)✨🛡️",
+      "body": "## ❄️ ⛄ : ¿Qué incluye?\n🛡️ Armadura de GLACEON SHYNY\n🔸 Casco\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n🔸 Pechera\n🛡️ Armadura: +8\n💪 Dureza de armadura: +2.5\n🔸 Pantalones\n🛡️ Armadura: +6\n💪 Dureza de armadura: +2.5\n🔸 Botas\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n## 🎁 ¿Dónde conseguirla?\nPodrás obtener este exclusivo set en **RANGOS MENSUALES**.",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577746682786087098.webp",
+      "author": "yulliana",
+      "date": "2026-12-02T18:02:02.292000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
+      "id": "1577746436257226813",
+      "type": "store",
+      "title": "ARTEFACTO DEL MES (RANGOS)",
+      "body": "## ¿QUÉ ES?\n**Calentador de Picos:** Funde automáticamente los minerales minados\n## ¿DONDE LO ENCONTRARAS?\nEn los **RANGOS MENSUALES**",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577746436257226813.webp",
+      "author": "yulliana",
+      "date": "2026-12-02T18:01:03.515000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
+      "id": "1577741542888579145",
+      "type": "announcement",
+      "title": "🚨 ¡LA ESPERA TERMINO!🎮",
+      "body": "Como ustedes lo pidieron, el mantenimiento está por finalizar. Tal como lo mencionamos, iniciaremos con un **85 % de los cambios realizados**.\nDurante el día podrían presentarse algunos reinicios adicionales a los habituales mientras terminamos de estabilizar y ajustar los últimos detalles.\n## 🕜 **Apertura del servidor: 1:30 p. m. (hora Colombia 🇨🇴)**\n¡Gracias por su paciencia y por acompañarnos durante este proceso! Estamos preparando todo para que puedan disfrutar de las novedades. 💜\n**¡Nos vemos dentro de Pokecraft Adventure!**",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577741542888579145.webp",
+      "author": "yulliana",
+      "date": "2026-12-02T17:41:36.845000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
       "id": "1577092302227382412",
       "type": "tiktok",
       "title": "Mira el vídeo completo ahora. TikTok · Yulliana",
@@ -301,42 +385,6 @@
       "pinned": false
     },
     {
-      "id": "1564394027082715207",
-      "type": "announcement",
-      "title": "🎃🍬 ¡HALLOWEEN AÚN NO TERMINA EN POKECRAFT ADVENTURE! 👻🧡",
-      "body": "🏡✨ ¡Aunque octubre está por terminar, todavía estás a tiempo de participar!\n🍭 Recuerda visitar las casas de tus compañeros, ¡algunas ya tienen su cofre dorado con dulces esperándote! 🎁\n🎃 ¿Todavía no tienes tu cofre?\n🧡 Decora tu casa con temática de Halloween y destina un espacio especial para los dulces.\n🎫 Abre un ticket y solicita a un miembro del staff que coloque tu cofre.\n👀 ¡No dejes pasar estos últimos días de octubre sin disfrutar de esta tradición!",
-      "image": "",
-      "author": "yulliana",
-      "date": "2026-10-26T21:43:21.092000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1563237058024312853",
-      "type": "announcement",
-      "title": "🚢🇨🇳 ¡LAS GACHAS REGRESAN A POKECRAFT ADVENTURE! 🎰✨",
-      "body": "📦 ¡El último barco acaba de llegar desde China y trae consigo una nueva oportunidad para poner a prueba tu suerte! 👀🔥\n🍀 Las gachas están de regreso, y quién sabe… ¡quizás esta vez la fortuna esté de tu lado y consigas esos premios que tanto deseas! 💎🏆\n⚠️ ¡RECUERDA, ENTRENADOR! Las gachas no son un método de farmeo ni una forma de conseguir recursos de manera constante. 🎲 Su propósito es divertirse, probar tu suerte y disfrutar de la emoción de descubrir qué premio te tocará.\n🎁 ¿Serás uno de los afortunados en conseguir los mejores premios o tendrás que intentarlo de nuevo?",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1563237058024312853.webp",
-      "author": "yulliana",
-      "date": "2026-10-23T17:05:58.173000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1559657206293733407",
-      "type": "announcement",
-      "title": "🎁💜 ¡SER FIEL A POKECRAFT ADVENTURE TIENE PREMIO! 🎖️",
-      "body": "¿Renuevas tu rango cada mes? ¡Entonces esto es para ti! 👀✨\n## 🔥 ¡DESBLOQUEA DESCUENTOS DE HASTA EL 100%!\n🥉 3 renovaciones → 25% OFF\n🥈 6 renovaciones → 50% OFF\n🥇 9 renovaciones → 75% OFF\n🏆 12 renovaciones → 100% OFF\n💎 Renueva el mismo rango mes a mes y convierte tu fidelidad en recompensas para tus próximas compras.\n🎫 ¿Ya te corresponde un descuento? ¡Solicítalo mediante un ticket antes de pagar!\n📜 Revisa toda la información y las condiciones en el canal de términos y condiciones.\n💜 ¡Tu aventura te recompensa en POKECRAFT ADVENTURE!",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1559657206293733407.webp",
-      "author": "yulliana",
-      "date": "2026-10-13T20:00:55.010000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
       "id": "1559376696757452901",
       "type": "store",
       "title": "Quedan solo 12h de descuentos, aprovecha antes de que terminen. <:324535lugiapoint:1534707639643279370>",
@@ -344,54 +392,6 @@
       "image": "",
       "author": "AnDrYw",
       "date": "2026-10-13T01:26:16.325000+00:00",
-      "url": "",
-      "featured": true,
-      "pinned": false
-    },
-    {
-      "id": "1559217182464938066",
-      "type": "store",
-      "title": "",
-      "body": "",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1559217182464938066.webp",
-      "author": "AnDrYw",
-      "date": "2026-10-12T14:52:25.154000+00:00",
-      "url": "",
-      "featured": true,
-      "pinned": false
-    },
-    {
-      "id": "1559216897118179370",
-      "type": "store",
-      "title": "🎂🎉 ¡LA JEFA SE VOLVIÓ LOCA Y ESTÁ TIRANDO LA CASA POR LA VENTANA! 💜🔥",
-      "body": "🥳 ¡Uno de nuestros fundadores está de cumpleaños y en POKECRAFT ADVENTURE lo celebramos a lo grande!\n🛒 ¡10% DE DESCUENTO EN TU CARRITO DE LA TIENDA ONLINE! 🎁\n> 💰 Válido en compras superiores a $5.\n> No aplica descuento sobre descuento.\n⏳ ¡PERO OJO, ENTRENADORES! Esta locura dura SOLO POR HOY. 👀💥\n💜 ¡Aprovecha, llena tu carrito y celebra con nosotros! Porque aquí los cumpleaños se festejan con sorpresas. 🎂✨",
-      "image": "",
-      "author": "AnDrYw",
-      "date": "2026-10-12T14:51:17.122000+00:00",
-      "url": "",
-      "featured": true,
-      "pinned": false
-    },
-    {
-      "id": "1555675242347761676",
-      "type": "store",
-      "title": "🌱🎃 ¡OCTUBRE LLEGÓ A POKECRAFT! 🎃🌱",
-      "body": "Este mes, ¡tus cultivos tienen 10% DE DESCUENTO! 🤑✨\n🌾 BOTANY PACKS🌾\nConsigue todo lo necesario para hacer crecer tus cultivos y aprovecha el descuento especial de octubre.\n## 🎃🌱 ¡BONUS ESPECIAL DE OCTUBRE! 🌱🎃\nPor la compra de cualquiera de nuestros BOTANY PACKS, ¡llévate un SCARECROW DE REGALO! 🎁👻\n🌾 El Scarecrow aumenta la velocidad de crecimiento de los cultivos normales a su alrededor.\n🛒 Disponible en nuestra tienda online",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1555675242347761676.webp",
-      "author": "yulliana",
-      "date": "2026-10-02T20:18:00.824000+00:00",
-      "url": "",
-      "featured": true,
-      "pinned": false
-    },
-    {
-      "id": "1555395183653294185",
-      "type": "store",
-      "title": "🛡️✨ ARMADURA POKÉMON DEL MES ✨🛡️ (ASCENSION PASS)",
-      "body": "## 🐦‍⬛  ¿Qué incluye?\n🛡️ Armadura de CERULEDGE\n🔸 Casco\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n🔸 Pechera\n🛡️ Armadura: +8\n💪 Dureza de armadura: +2.5\n🔸 Pantalones\n🛡️ Armadura: +6\n💪 Dureza de armadura: +2.5\n🔸 Botas\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n## 🎁 ¿Dónde conseguirla?\nPodrás obtener este exclusivo set en el **ASCENSION PASS**, siguiendo el camino **Prestige**.\n<:2827derpcharmander:1532192981765853336> ¡Equípate con el estilo de CERULEDGE y demuestra tu progreso mientras desbloqueas las recompensas del pase!",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1555395183653294185.webp",
-      "author": "yulliana",
-      "date": "2026-10-02T01:45:09.628000+00:00",
       "url": "",
       "featured": true,
       "pinned": false
