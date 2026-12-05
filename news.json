@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "1578841968165789786",
+      "type": "event",
+      "title": "🧊🏁 ¡ICE RUSH: CARRERA GLACIAL! 🏁🧊",
+      "body": "🚤❄️ ¡Prepárate para deslizarte sobre el hielo a toda velocidad! Este domingo llega una emocionante carrera de botes donde solo los más rápidos lograrán alcanzar la victoria. 🏆\n##📅 Fecha: Domingo 6 de diciembre\n## ⏰ Hora: 7:00 p.m. (hora servidor)\n##🎒 ¿Qué debes traer? ¡Absolutamente nada!\nSolo necesitas asistir con muchas ganas de participar, divertirte y darlo todo para ganar. 😎🔥\n¿Serás el más rápido sobre el hielo? ¡Ven a demostrarlo!\n💨 ¡Nos vemos en la pista, entrenadores! 🚤❄️",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1578841968165789786.webp",
+      "author": "yulliana",
+      "date": "2026-12-05T18:34:18.676000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
       "id": "1577768961548886109",
       "type": "announcement",
       "title": "🎮 ¡JUEGA, DIVIÉRTETE Y DESAFÍA A TUS AMIGOS! 🏓♟️",
@@ -296,18 +308,6 @@
       "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1567775510149468261.webp",
       "author": "yulliana",
       "date": "2026-11-05T05:40:09.480000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1566591259290632223",
-      "type": "event",
-      "title": "Recuerda que hoy tenemos mini evento",
-      "body": "Los esperamos",
-      "image": "",
-      "author": "yulliana",
-      "date": "2026-11-01T23:14:22.073000+00:00",
       "url": "",
       "featured": false,
       "pinned": false
