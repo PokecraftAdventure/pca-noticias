@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "1579429578873512026",
+      "type": "event",
+      "title": "🎄🎁 ¡SALVA LA NAVIDAD! 🎁🎄",
+      "body": "🚨 ¡La Navidad está en peligro! 🚨\nEl Grinch se ha apoderado de los regalos y los ha escondido por todo el spawn. ¡Ahora depende de ti ayudar a recuperarlos!\n## 🎅 ¿QUÉ DEBES HACER?\n🎄 Dirígete al spawn.\n🎁 Conversa con el **GUARDIÁN DE LA NAVIDAD** , quien te dará las indicaciones para iniciar tu misión.\n🔍 Explora cada rincón del spawn y encuentra los regalos escondidos.\n🖱️ ¡Dale clic derecho a cada regalo para que cuente en tu misión!\n### ✨ ¡MISIÓN ESPECIAL DISPONIBLE DURANTE TODO DICIEMBRE! ✨\nCompleta la misión y llévate una recompensa especial. 🎁\n👀 ¿Serás capaz de salvar la Navidad ant",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1579429578873512026.webp",
+      "author": "yulliana",
+      "date": "2026-12-07T09:29:15.986000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
+      "id": "1579335655505404058",
+      "type": "announcement",
+      "title": "🌋 ¡HOENN HA LLEGADO A POKECRAFT ADVENTURE! 🌊",
+      "body": "La aventura comienza, pero desbloquear los gimnasios no será nada fácil… 👀\n🔓 ¡Completa las misiones globales!\n📜 Abre el menú de misiones con la tecla H.\n🌍 Las misiones son GLOBALES, todos los jugadores deberán colaborar.\n🏆 Completa los objetivos y contribuye a desbloquear los gimnasios de Hoenn.\n¡El destino de la región está en tus manos! ¿Estás preparado para el desafío? 🔥\n⚔️ ¡Hoenn te espera, entrenador! ⚡",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1579335655505404058.webp",
+      "author": "yulliana",
+      "date": "2026-12-07T03:16:02.910000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
+      "id": "1579316948662222970",
+      "type": "store",
+      "title": "🎁 ¡PROMOCIÓN ESPECIAL DE LLAVES! 🔑✨",
+      "body": "¡Aprovecha esta increíble oferta en POKECRAFT ADVENTURE!\n🔥 Por la compra conjunta de 4 paquetes de llaves de la misma línea, convierte una de tus llaves en una llave TRUCADA!\n🍀 La Llave Trucada cuenta con una mayor probabilidad de obtener recompensas raras. ¡No dejes pasar esta oportunidad!\n⚠️ IMPORTANTE: Los 4 paquetes deben adquirirse en una misma compra. No se aceptan compras por separado para acceder a la promoción.",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1579316948662222970.webp",
+      "author": "yulliana",
+      "date": "2026-12-07T02:01:42.851000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
       "id": "1578841968165789786",
       "type": "event",
       "title": "🧊🏁 ¡ICE RUSH: CARRERA GLACIAL! 🏁🧊",
@@ -289,18 +325,6 @@
       "pinned": false
     },
     {
-      "id": "1568758331856650455",
-      "type": "event",
-      "title": "📢 ¡NO OLVIDES QUE MAÑANA TENEMOS EVENTO! 🎮🔥",
-      "body": "Prepárate porque este domingo 8 de noviembre nos volvemos a encontrar para disfrutar de un nuevo evento en POKECRAFT ADVENTURE.",
-      "image": "",
-      "author": "yulliana",
-      "date": "2026-11-07T22:45:32.435000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
       "id": "1567775510149468261",
       "type": "announcement",
       "title": "🔧 ¡SPAWN EN MANTENIMIENTO! 🔧",
@@ -370,30 +394,6 @@
       "date": "2026-10-30T20:06:04.125000+00:00",
       "url": "",
       "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1564395409621782630",
-      "type": "announcement",
-      "title": "🧪☣️ ¡EL LABORATORIO DE POKECRAFT ADVENTURE HA ABIERTO SUS PUERTAS! 🧬🔬",
-      "body": "Después de una intensa limpieza de desechos tóxicos, ¡nuestros científicos están listos para recibirte nuevamente! 🧑‍🔬✨\n🔬 ¿En qué consiste la investigación?\nLos científicos necesitan tu ayuda para estudiar diferentes Pokémon y tú puedes contribuir a sus investigaciones. 🧬\n🐾 ¿Qué debes hacer? 📖 Dirígete al canal , donde encontrarás una explicación detallada de todo lo que debes hacer para participar en esta investigación. 💰 Entrega tus Pokémon a los científicos y recibe Cobbledollars a cambio.",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1564395409621782630.webp",
-      "author": "yulliana",
-      "date": "2026-10-26T21:48:50.715000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1559376696757452901",
-      "type": "store",
-      "title": "Quedan solo 12h de descuentos, aprovecha antes de que terminen. <:324535lugiapoint:1534707639643279370>",
-      "body": "",
-      "image": "",
-      "author": "AnDrYw",
-      "date": "2026-10-13T01:26:16.325000+00:00",
-      "url": "",
-      "featured": true,
       "pinned": false
     },
     {
