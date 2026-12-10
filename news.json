@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "1580391128631345162",
+      "type": "event",
+      "title": "🎄🍪 ¡CONCURSO DE CASAS DE JENGIBRE! 🍪🎄",
+      "body": "🏠✨ ¡Es hora de demostrar tu creatividad y competir por el primer lugar!\nParticipa en nuestro evento de Construcción de Casas de Jengibre. Diseña, decora y construye una casa espectacular para impresionar a todos.\n## 🎨 ¿Cómo participar?\n🍬 Construye tu propia casa de jengibre, tenla lista para el evento\n🏆 Compite por el primer lugar.\n👀 ¡Se calificará únicamente el exterior de la construcción!\n## 📅 FECHA: Domingo 27 de diciembre.\n## ⏰ HORA: 7:00 PM (Hora del servidor).\n🎅 ¡Construye, deja volar tu imaginación y demuestra quién tiene la mejor casa de jengibre de Pokecraft Adventure!\n❄️ ¡Que ",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1580391128631345162.webp",
+      "author": "yulliana",
+      "date": "2026-12-10T01:10:07.313000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
+      "id": "1580346152945979413",
+      "type": "store",
+      "title": "❄️ ¡LAS SKINS DE POKÉMON YA ESTÁN DISPONIBLES! ❄️",
+      "body": "¡Dale a tus Pokémon un estilo único esta temporada! ☃️✨\nYa puedes adquirir nuestras nuevas **Skins de Pokémon de Navidad** en la tienda online de Pokecraft Adventure.\n🎨 Versiones Normal y Shiny.\n♾️ Skins Permanentes.\n♻️ Skins Reutilizables.\n🛒 **¡Encuentra tus favoritas y adquiere las tuyas ahora!**\n🔗 Visita nuestra tienda online:",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1580346152945979413.webp",
+      "author": "yulliana",
+      "date": "2026-12-09T22:11:24.274000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
       "id": "1579429578873512026",
       "type": "event",
       "title": "🎄🎁 ¡SALVA LA NAVIDAD! 🎁🎄",
@@ -313,18 +337,6 @@
       "pinned": false
     },
     {
-      "id": "1569138405638545433",
-      "type": "event",
-      "title": "EL EVENTO ESTA POR COMENZAR",
-      "body": "ACERCATE A WAYSTONE ESTADIO",
-      "image": "",
-      "author": "yulliana",
-      "date": "2026-11-08T23:55:49.086000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
       "id": "1567775510149468261",
       "type": "announcement",
       "title": "🔧 ¡SPAWN EN MANTENIMIENTO! 🔧",
@@ -356,18 +368,6 @@
       "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1566561182389764266.webp",
       "author": "yulliana",
       "date": "2026-11-01T21:14:51.181000+00:00",
-      "url": "",
-      "featured": true,
-      "pinned": false
-    },
-    {
-      "id": "1566560942764859442",
-      "type": "store",
-      "title": "ARTEFACTO DEL MES (RANGOS)",
-      "body": "## ¿QUÉ ES?\n**Botas de conejo:** Salta más alto cuando te lo pones, aumenta la distancia máxima de caída segura.\n## ¿DONDE LO ENCONTRARAS?\nEn los **RANGOS MENSUALES**",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1566560942764859442.webp",
-      "author": "yulliana",
-      "date": "2026-11-01T21:13:54.050000+00:00",
       "url": "",
       "featured": true,
       "pinned": false
