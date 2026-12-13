@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "1581507572937265273",
+      "type": "event",
+      "title": "🎉 ¡EVENTO DE BINGO EN POKECRAFT ADVENTURE! 🎉",
+      "body": "Antes que nada, queremos ofrecerles nuestras disculpas por no estar presentes. Se nos presentó un compromiso y esperamos que, aun así, puedan divertirse y disfrutar de este mod creado especialmente por nosotros para ustedes. 💜\n## 🎁 ¡LOS INVITAMOS A PARTICIPAR EN NUESTRO BINGO!\n### 📅 Fecha: Domingo 13 de diciembre (avisaremos cuando se active)\n### 📍 Lugar: Estadio de Pokecraft Adventure\n### 🎮 Encargado: Jaime\n## 🎲 ¿CÓMO SE JUGARÁ?\n1️⃣ Dirígete al estadio, donde encontrarás a Jaime, el NPC encargado del evento.\n2️⃣ Habla con Jaime y acepta la misión del Bingo.\n3️⃣ Una vez aceptada la misió",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1581507572937265273.webp",
+      "author": "yulliana",
+      "date": "2026-12-13T03:06:28.378000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
       "id": "1580391128631345162",
       "type": "event",
       "title": "🎄🍪 ¡CONCURSO DE CASAS DE JENGIBRE! 🍪🎄",
@@ -320,18 +332,6 @@
       "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1569294271255945337.webp",
       "author": "yulliana",
       "date": "2026-11-09T10:15:10.345000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1569186715195674687",
-      "type": "event",
-      "title": "🔨💰 ¡ SUBASTAS NOVIEMBRE ! 💰🔨",
-      "body": "¿Tienes objetos que ya no utilizas? 👀\n¿Guardas cosas que podrían interesarle a otro entrenador? 👀\n¡Entonces prepárate para nuestra SUBASTA POKECRAFT! 🤑🔥\n🎒 ¿QUÉ PUEDES LLEVAR?\n✨ Pokémon\n🍬 Caramelos EXP / Caramelos raros\n⚔️ Objetos para Pokémon\n📚 Libros\n🎯 Poké Balls y objetos de aventura\n💎 Objetos valiosos o difíciles de conseguir\n💰 ¡Y tus propios Cobbledolars para pujar!\n🏪 EL SERVIDOR TAMBIÉN PONDRÁ OBJETOS EN SUBASTA, pero tú también podrás convertirte en vendedor y poner tus propios objetos a disposición de otros jugadores.\n🔨 TÚ TRAES EL OBJETO.\n💰 LOS JUGADORES PUJAN.\n🏆 ¡Y EL ME",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1569186715195674687.webp",
-      "author": "yulliana",
-      "date": "2026-11-09T03:07:46.982000+00:00",
       "url": "",
       "featured": false,
       "pinned": false
