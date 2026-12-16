@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "1582636946428137483",
+      "type": "store",
+      "title": "🎄🎅 ¡DESCUENTO NAVIDEÑO EN POKECRAFT ADVENTURE! 🎅🎄",
+      "body": "¿Ya tienes tu skin para esta Navidad? 🎁✨\nIngresa a nuestra tienda online, dirígete a **COSMÉTICOS** y busca el apartado **SKINS POKÉMON**.\n🔥 ¡Aprovecha el 10% DE DESCUENTO en todas las skins navideñas!\n🎁 ¡Y eso no es todo! Por tu compra, llévate de regalo una LLAVE TESORO para utilizarla en nuestras Crates. 🔑💎\n⏳ ¡Promoción válida hasta el domingo 20 de diciembre!\n🎄 ¡No dejes pasar esta oportunidad y disfruta de la temporada navideña en PokeCraft Adventure! ❤️",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1582636946428137483.webp",
+      "author": "yulliana",
+      "date": "2026-12-16T05:54:12.001000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
       "id": "1581507572937265273",
       "type": "event",
       "title": "🎉 ¡EVENTO DE BINGO EN POKECRAFT ADVENTURE! 🎉",
@@ -356,18 +368,6 @@
       "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1566561428683358298.webp",
       "author": "yulliana",
       "date": "2026-11-01T21:15:49.902000+00:00",
-      "url": "",
-      "featured": true,
-      "pinned": false
-    },
-    {
-      "id": "1566561182389764266",
-      "type": "store",
-      "title": "🛡️✨ ARMADURA POKÉMON DEL MES (RANGOS)✨🛡️",
-      "body": "## 🐦‍⬛  : ¿Qué incluye?\n🛡️ Armadura de CORVIKNIGHT SHYNY\n🔸 Casco\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n🔸 Pechera\n🛡️ Armadura: +8\n💪 Dureza de armadura: +2.5\n🔸 Pantalones\n🛡️ Armadura: +6\n💪 Dureza de armadura: +2.5\n🔸 Botas\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n## 🎁 ¿Dónde conseguirla?\nPodrás obtener este exclusivo set en **RANGOS MENSUALES**.",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1566561182389764266.webp",
-      "author": "yulliana",
-      "date": "2026-11-01T21:14:51.181000+00:00",
       "url": "",
       "featured": true,
       "pinned": false
