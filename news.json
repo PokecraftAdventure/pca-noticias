@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "1583313887057420429",
+      "type": "announcement",
+      "title": "🎭 SQUID POKECRAFT 🦑 |",
+      "body": "🚨 ¿Estás listo para competir? ¡Prepárate porque este domingo llegan los juegos más desafiantes a POKECRAFT ADVENTURE!\n## Fecha: 20 de Diciembre de 2026\n## Hora: 07:00 pm hora servidor\n🔴 Alista tu mejor estrategia, reúne tu valentía y prepara tu skin con la temática de los jugadores de El Juego del Calamar.\n🎮 Supera los desafíos, demuestra de qué estás hecho y lucha por llegar hasta el final.\n🏆 ¡TENEMOS UN GRAN PREMIO ESPERANDO AL GANADOR!\n📅 ¡Nos vemos este domingo en POKECRAFT ADVENTURE!\n🔺 🔵 🟩 QUE COMIENCEN LOS JUEGOS.\n# Nota: Si participaras reacciona con un ✅",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1583313887057420429.webp",
+      "author": "yulliana",
+      "date": "2026-12-18T02:44:07.224000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
       "id": "1582636946428137483",
       "type": "store",
       "title": "🎄🎅 ¡DESCUENTO NAVIDEÑO EN POKECRAFT ADVENTURE! 🎅🎄",
@@ -380,18 +392,6 @@
       "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1566547597596950549.webp",
       "author": "yulliana",
       "date": "2026-11-01T20:20:52.314000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1565819096531083475",
-      "type": "announcement",
-      "title": "🎃 ¡EL PASE DE OCTUBRE ESTÁ POR TERMINAR! 🎃",
-      "body": "Entrenadores, estamos a un dia de finalizar el pase de octubre. ⏳ No olviden reclamar todas sus recompensas antes de que termine el mes.\n¡No dejen pasar la oportunidad de llevarse los premios que han conseguido con su esfuerzo! 🎁✨",
-      "image": "",
-      "author": "yulliana",
-      "date": "2026-10-30T20:06:04.125000+00:00",
       "url": "",
       "featured": false,
       "pinned": false
