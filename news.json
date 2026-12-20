@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "1584332445644230758",
+      "type": "event",
+      "title": "🦑🔥 ¡HOY LLEGA SQUID POKECRAFT! 🔥🦑",
+      "body": "¡Prepárate, entrenador! Hoy tendrás que demostrar tus habilidades, superar los desafíos y luchar por ser el último en pie. 👀\n👕 Prepara tu vestimenta de jugador, porque entrarás a una competencia donde cada decisión cuenta.\n🏆 ¡SOLO HABRÁ UN GANADOR!\n¿Estás listo para sobrevivir y llevarte la victoria?\n📍 ¡Nos vemos hoy en POKECRAFT ADVENTURE",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1584332445644230758.webp",
+      "author": "yulliana",
+      "date": "2026-12-20T22:11:30.515000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
       "id": "1583313887057420429",
       "type": "announcement",
       "title": "🎭 SQUID POKECRAFT 🦑 |",
@@ -344,18 +356,6 @@
       "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1569589066415087757.webp",
       "author": "yulliana",
       "date": "2026-11-10T05:46:34.988000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1569294271255945337",
-      "type": "event",
-      "title": "🎉 ¡Muchas gracias por participar!",
-      "body": "Queremos agradecer a todos los que formaron parte del evento de ayer. Esperamos que se hayan divertido y disfrutado de este espacio junto a toda la comunidad. 💜\n¡Gracias por seguir siendo parte de POKECRAFT y darle vida a nuestra comunidad!\n🔥 ¡Nos vemos en el próximo evento, entrenadores!",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1569294271255945337.webp",
-      "author": "yulliana",
-      "date": "2026-11-09T10:15:10.345000+00:00",
       "url": "",
       "featured": false,
       "pinned": false
