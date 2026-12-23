@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "1585126534228742184",
+      "type": "announcement",
+      "title": "🎴✨ ¡LLEGA LA TIENDA TCG A POKECRAFT ADVENTURE! ✨🎴",
+      "body": "¡Entrenadores, tenemos novedades! 🃏🔥\nLa tienda TCG ya está disponible. ¡Es momento de visitarla y descubrir el mundo de las cartas Pokémon!\n## 📸 ¡PARTICIPA Y GANA!\n1. Visita la nueva tienda TCG.\n2. Tómate una fotografía dentro de ella.\n3. Compártela en el canal   y coloca tu Nick del juego.\n4. ¡Podrás ganar un premio a la mejor fotografía! 🏆\n## 🎴 ¡RECUERDA COLECCIONAR TUS CARTAS!\nSe acerca un evento especial y queremos que estés preparado. 👀\n🔥 ¡No te quedes atrás, entrenador! Tu colección apenas comienza.\n¡Nos vemos en Pokecraft Adventure! ⚡",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1585126534228742184.webp",
+      "author": "yulliana",
+      "date": "2026-12-23T02:46:55.987000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
       "id": "1584332445644230758",
       "type": "event",
       "title": "🦑🔥 ¡HOY LLEGA SQUID POKECRAFT! 🔥🦑",
@@ -382,18 +394,6 @@
       "date": "2026-11-01T21:15:49.902000+00:00",
       "url": "",
       "featured": true,
-      "pinned": false
-    },
-    {
-      "id": "1566547597596950549",
-      "type": "announcement",
-      "title": "💀🌹 ¡EL LEGADO DE LAS ALMAS HA COMENZADO! 🌹💀",
-      "body": "🕯️ ¡Una nueva temporada ha llegado a PokeCraft Adventure! El Ascension Pass: DÍA DE MUERTOS ya está disponible. 🎃✨\nPrepárate para una aventura llena de misterio, recuerdos y recompensas especiales. ¡Es momento de descubrir lo que esta temporada tiene preparado para ti!\n## 🏵️ ¿PODRÁS COMPLETAR EL DESAFÍO?\nCompleta misiones, sube de nivel y reclama todas las recompensas de esta temporada.\nCada nivel te acerca más a conseguir los premios más especiales. ¡No dejes que las almas se lleven tus recompensas!\n🌺 Y para quienes logren alcanzar el PRESTIGE…\n💀 ¡Las recompensas más exclusivas te espera",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1566547597596950549.webp",
-      "author": "yulliana",
-      "date": "2026-11-01T20:20:52.314000+00:00",
-      "url": "",
-      "featured": false,
       "pinned": false
     },
     {
