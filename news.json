@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "1585430282574635101",
+      "type": "store",
+      "title": "🎄🎅 ¡OFERTAS DE NAVIDAD Y FIN DE AÑO EN POKECRAFT ADVENTURE! 🎁✨",
+      "body": "¡Celebra estas fiestas con increíbles descuentos! 🥳\n🔥 ¡10% DE DESCUENTO EN TODA LA TIENDA! 🔥\nAprovecha esta oportunidad para conseguir tus skins y productos favoritos a un precio especial. 🎁\n⏳ ¡No dejes pasar esta promoción y disfruta de nuestras ofertas navideñas!\n💚 ¡La Navidad llega con sorpresas a PCA! 🎄",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1585430282574635101.webp",
+      "author": "yulliana",
+      "date": "2026-12-23T22:53:55.236000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
       "id": "1585126534228742184",
       "type": "announcement",
       "title": "🎴✨ ¡LLEGA LA TIENDA TCG A POKECRAFT ADVENTURE! ✨🎴",
@@ -382,18 +394,6 @@
       "date": "2026-11-05T05:40:09.480000+00:00",
       "url": "",
       "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1566561428683358298",
-      "type": "store",
-      "title": "🛡️✨ ARMADURA POKÉMON DEL MES ✨🛡️ (ASCENSION PASS)",
-      "body": "## 🐦‍⬛  ¿Qué incluye?\n🛡️ Armadura de CORVIKNIGHT\n🔸 Casco\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n🔸 Pechera\n🛡️ Armadura: +8\n💪 Dureza de armadura: +2.5\n🔸 Pantalones\n🛡️ Armadura: +6\n💪 Dureza de armadura: +2.5\n🔸 Botas\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n## 🎁 ¿Dónde conseguirla?\nPodrás obtener este exclusivo set en el **ASCENSION PASS**, siguiendo el camino **Prestige**.\n<:2827derpcharmander:1532192981765853336> ¡Equípate con el estilo de CORVIKNIGHT y demuestra tu progreso mientras desbloqueas las recompensas del pase!",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1566561428683358298.webp",
-      "author": "yulliana",
-      "date": "2026-11-01T21:15:49.902000+00:00",
-      "url": "",
-      "featured": true,
       "pinned": false
     },
     {
