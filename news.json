@@ -1,10 +1,22 @@
 {
   "items": [
     {
+      "id": "1585555805103722649",
+      "type": "announcement",
+      "title": "🎄💜 ¡FELIZ NAVIDAD Y PRÓSPERO AÑO NUEVO! 🎆",
+      "body": "De parte de todo el equipo de POKECRAFT ADVENTURE, queremos desearles una Navidad llena de alegría, amor y momentos especiales, y un Año Nuevo lleno de éxitos, aventuras y nuevas experiencias. ✨\nGracias por acompañarnos, por ser parte de esta comunidad y por hacer que cada aventura sea especial. 🫶\nEsperamos seguir compartiendo muchísimos momentos, eventos y aventuras junto a ustedes.\n¡Los queremos muchísimo! 💜\n**🎁 ¡Felices fiestas, familia PCA! 🎅**",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1585555805103722649.webp",
+      "author": "yulliana",
+      "date": "2026-12-24T07:12:42.139000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
       "id": "1585430282574635101",
       "type": "store",
       "title": "🎄🎅 ¡OFERTAS DE NAVIDAD Y FIN DE AÑO EN POKECRAFT ADVENTURE! 🎁✨",
-      "body": "¡Celebra estas fiestas con increíbles descuentos! 🥳\n🔥 ¡10% DE DESCUENTO EN TODA LA TIENDA! 🔥\nAprovecha esta oportunidad para conseguir tus skins y productos favoritos a un precio especial. 🎁\n⏳ ¡No dejes pasar esta promoción y disfruta de nuestras ofertas navideñas!\n💚 ¡La Navidad llega con sorpresas a PCA! 🎄",
+      "body": "¡Celebra estas fiestas con increíbles descuentos! 🥳\n🔥 ¡10% DE DESCUENTO EN TODA LA TIENDA! 🔥\nDel 23 al 31 de Diciembre\nAprovecha esta oportunidad para conseguir tus skins y productos favoritos a un precio especial. 🎁\n⏳ ¡No dejes pasar esta promoción y disfruta de nuestras ofertas navideñas!\n💚 ¡La Navidad llega con sorpresas a PCA! 🎄",
       "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1585430282574635101.webp",
       "author": "yulliana",
       "date": "2026-12-23T22:53:55.236000+00:00",
@@ -380,18 +392,6 @@
       "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1569589066415087757.webp",
       "author": "yulliana",
       "date": "2026-11-10T05:46:34.988000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1567775510149468261",
-      "type": "announcement",
-      "title": "🔧 ¡SPAWN EN MANTENIMIENTO! 🔧",
-      "body": "Entrenadores, estamos realizando trabajos de mantenimiento y mejoras en el Spawn.\nLes pedimos un poco de paciencia mientras terminamos los ajustes. ¡Pronto estará todo listo para seguir disfrutando de la aventura! 💙\n¡Gracias por su comprensión!",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1567775510149468261.webp",
-      "author": "yulliana",
-      "date": "2026-11-05T05:40:09.480000+00:00",
       "url": "",
       "featured": false,
       "pinned": false
