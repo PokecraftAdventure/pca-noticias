@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "1587350545922916573",
+      "type": "store",
+      "title": "🎉 ¡NUEVAS SKINS POKÉMON DE FIN DE AÑO! ✨",
+      "body": "¡Cerramos el año con nuevas skins para darle un estilo único a tus Pokémon! 🐉🔥\nYa están disponibles nuevas incorporaciones en nuestro catálogo. 👀\n🛍️ ¿Quieres descubrirlas?\nPresiona la tecla C dentro del juego, dirígete a Skins → Categorías y explora todas las novedades.\n💎 ¡Encuentra tus favoritas y dale un nuevo estilo a tu equipo!\n🎮 Pokecraft Adventure\n¡Gracias por acompañarnos durante este año! ❤️",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1587350545922916573.webp",
+      "author": "yulliana",
+      "date": "2026-12-29T06:04:21.695000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
+      "id": "1587336139436462150",
+      "type": "event",
+      "title": "⚔️ ¡PRIMER TORNEO PVP POKÉMON DEL 2027 – POKECRAFT ADVENTURE! ⚔️",
+      "body": "🎉 ¡Empezamos el año con un enfrentamiento épico! Llega el primer torneo PvP del año, donde los mejores entrenadores demostrarán quién tiene la estrategia definitiva.\n## 🏆 PREMIOS\n🥇 Primer lugar: Premio especial. 🥈 Segundo lugar: Premio especial. 🥉 Tercer lugar: Premio especial.\n## 📅 Fecha: 3 de enero de 2027.\n## Hora: 19:00 pm hora servidor\n## ⚔️ REGLAS DEL TORNEO\n* 📊 Nivel de combate: 50.\n* 🚫 No se permiten Pokémon legendarios.\n* 🚫 No se permiten Pokémon Paradoja.\n* 🚫 No se permiten Pokémon Ultra entes\n* 🚫 No se permiten Pokémon singulares\n* ✅ Solo Pokémon convencionales.\n* 💎 Tera",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1587336139436462150.webp",
+      "author": "yulliana",
+      "date": "2026-12-29T05:07:06.921000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
+      "id": "1587335734938042494",
+      "type": "event",
+      "title": "FELIZ DIA DE LOS INOCENTES <:71351squirtlelaughing:1532196997052891176> <:3554pikagiggle:1532195833544446132>",
+      "body": "",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1587335734938042494.webp",
+      "author": "yulliana",
+      "date": "2026-12-29T05:05:30.481000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
       "id": "1587265731265962144",
       "type": "store",
       "title": "🪙 ¡LLEGAN LOS YEMS A POKECRAFT ADVENTURE! ✨",
@@ -313,18 +349,6 @@
       "pinned": false
     },
     {
-      "id": "1575784988564262932",
-      "type": "store",
-      "title": "🖤 ¡BLACK FRIDAY EN POKECRAFT ADVENTURE! 🛍️",
-      "body": "¡Las ofertas ya están aquí! Desde hoy 27 hasta el 29 de noviembre, aprovecha el Black Friday de Pokecraft con descuentos especiales y nuevos objetos que llegan por tiempo limitado. 👀\n💥 ¡25% DE DESCUENTO! Disfruta de ofertas especiales en la tienda y aprovecha estos días para conseguir aquello que tenías pendiente.\n## ✨ NOVEDADES EXCLUSIVAS\n### ⛏️ Goldengo de Netherita\n¡Disponible exclusivamente durante estos días de descuento! Una oportunidad única para conseguirlo antes de que termine la promoción.\n### 🔑 Llaves de Crates\nNuevas opciones para probar tu suerte y conseguir recompensas.\n### 🖼",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1575784988564262932.webp",
-      "author": "yulliana",
-      "date": "2026-11-27T08:06:57.943000+00:00",
-      "url": "",
-      "featured": true,
-      "pinned": false
-    },
-    {
       "id": "1575188155106336819",
       "type": "event",
       "title": "⚔️ EVENTO: LA ÚLTIMA BATALLA",
@@ -344,30 +368,6 @@
       "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1573760980754763797.webp",
       "author": "yulliana",
       "date": "2026-11-21T18:04:16.877000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1571859703657668620",
-      "type": "event",
-      "title": "🎱 ¡UNO EN LA MESA! 🎱",
-      "body": "¡Entrenadores, es hora de demostrar quién tiene mejor puntería! 🔥\nEste domingo 22 de noviembre tendremos un evento de BILLAR donde la precisión y la estrategia serán la clave para llevarse la victoria. 🎯\n¿Quién será el último en quedarse con la mesa? 👀\n🎱 ¡Preparen sus mejores tiros y nos vemos en la mesa!\n## 📅 Domingo 22 de noviembre\n## Horario:\n7:00 PM HORA SERVIDOR (lo encuentras en el Tab dentro del server)\n🇨🇴 Colombia: 7:00 p. m.\n🇪🇨 Ecuador: 7:00 p. m.\n🇵🇪 Perú: 7:00 p. m.\n🇸🇻 El Salvador: 6:00 p. m.\n🇲🇽 Ciudad de México: 6:00 p. m.\n🇨🇱 Chile: 9:00 p. m.\n🇦🇷 Argentina: 9:00 p",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1571859703657668620.webp",
-      "author": "yulliana",
-      "date": "2026-11-16T12:09:17.093000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1571625857481441441",
-      "type": "event",
-      "title": "🎉 ¡TENEMOS UNA SORPRESA PARA TI! 🎉",
-      "body": "Por participar en nuestra subasta de noviembre, tenemos preparada una recompensa increíble que no querrás perderte. 👀✨\nRecuerda que puedes subastar cualquier objeto: Pokémon, ítems y mucho más. ¡Anímate a participar y encuentra algo que te sorprenda!\n🔥 ¡Te esperamos dentro de POKECRAFT ADVENTURE! No te lo pierdas. 💜",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1571625857481441441.webp",
-      "author": "yulliana",
-      "date": "2026-11-15T20:40:03.820000+00:00",
       "url": "",
       "featured": false,
       "pinned": false
