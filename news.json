@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "1587265731265962144",
+      "type": "store",
+      "title": "🪙 ¡LLEGAN LOS YEMS A POKECRAFT ADVENTURE! ✨",
+      "body": "¡La moneda oficial del servidor ya está aquí! 🎉\nCon los **YEMS** podrás intercambiar y conseguir una gran variedad de **Skins de Pokémon** para personalizar tu aventura. 🐉💎\n## 🎮 ¿Cómo revisar el catálogo?\n1. Presiona la tecla **C** dentro del juego.\n2. Dirígete a la sección **Skins**.\n3. Selecciona **Categorías**.\n4. ¡Explora todas las skins disponibles y descubre cuáles puedes conseguir con tus YEMS!\n## 👀 ¿QUIERES VER UNA SKIN EN JUEGO?\n¡No te quedes con las ganas! Si deseas ver cómo luce alguna skin dentro del juego, contáctate con un administrador y con gusto te la mostraremos. 💜\n## \ud83c",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1587265731265962144.webp",
+      "author": "yulliana",
+      "date": "2026-12-29T00:27:20.305000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
+      "id": "1587230413066084482",
+      "type": "event",
+      "title": "🚨🐉 ¡LA MAYOR ACTUALIZACIÓN DE POKECRAFT ADVENTURE ESTÁ POR LLEGAR! ⚔️✨",
+      "body": "¡Prepárate porque el mundo de PCA está a punto de cambiar para siempre!\nEsta vez no solo llegan nuevas criaturas... ¡llega una experiencia completamente diferente!\n🐉 ICE AND FIRE: DRAGONS\nDragones de fuego y hielo, criaturas salvajes y nuevos desafíos que pondrán a prueba tu valentía.\n🛡️ ARMADURAS LEGENDARIAS\nNuevos conjuntos de armaduras con habilidades especiales, efectos únicos y poderes que cambiarán tu forma de combatir.\n🔮 ARS NOUVEAU: EL ARTE DE LA MAGIA\nAprende a crear tus propios hechizos, descubre rituales, domina poderes arcanos y conviértete en un verdadero maestro de la magia.\n⚔",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1587230413066084482.webp",
+      "author": "yulliana",
+      "date": "2026-12-28T22:06:59.790000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
       "id": "1585555805103722649",
       "type": "announcement",
       "title": "🎄💜 ¡FELIZ NAVIDAD Y PRÓSPERO AÑO NUEVO! 🎆",
@@ -313,18 +337,6 @@
       "pinned": false
     },
     {
-      "id": "1574116285418307584",
-      "type": "store",
-      "title": "🖤🔥 ¡EL BLACK FRIDAY LLEGA A POKECRAFT ADVENTURE! 🔥🖤",
-      "body": "¡Es momento de aprovechar y llevarte eso que tanto quieres! 👀\n💥 25% DE DESCUENTO EN TODA LA TIENDA\n📅 Del 27 al 29 de noviembre\n🎁 ¡Tres días para conseguir tus productos favoritos a un precio especial!\n⚠️ No dejes pasar esta oportunidad, porque cuando termine el plazo, ¡vuelven los precios habituales!\n🛒 ¡PREPARA TU CARRITO Y APROVECHA EL BLACK FRIDAY!",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1574116285418307584.webp",
-      "author": "yulliana",
-      "date": "2026-11-22T17:36:08.110000+00:00",
-      "url": "",
-      "featured": true,
-      "pinned": false
-    },
-    {
       "id": "1573760980754763797",
       "type": "event",
       "title": "🎱 ¡MAÑANA NOS VEMOS EN LA MESA! 🔥",
@@ -356,18 +368,6 @@
       "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1571625857481441441.webp",
       "author": "yulliana",
       "date": "2026-11-15T20:40:03.820000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1571303733222965359",
-      "type": "event",
-      "title": "🔔  SUBASTA DE NOVIEMBRE! 🎉",
-      "body": "Mañana tenemos una cita en Pokecraft. Prepárate para una subasta llena de sorpresas, Pokémon, objetos y muchas oportunidades que no querrás perderte. 👀🔥\n¡No faltes, te esperamos! 💜",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1571303733222965359.webp",
-      "author": "yulliana",
-      "date": "2026-11-14T23:20:03.412000+00:00",
       "url": "",
       "featured": false,
       "pinned": false
