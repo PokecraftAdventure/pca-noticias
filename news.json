@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "1588647572321603776",
+      "type": "announcement",
+      "title": "❄️ ¡MISIÓN DEL GUARDIÁN DE HIELO COMPLETADA! ❄️",
+      "body": "La misión de GUARDIÁN DE HIELO ha sido cumplida y ha llegado el momento de encontrarlo. 🧊\n🌍 ¡Aparecerá en el mundo durante las próximas 24 HORAS!\nAprovecha esta oportunidad para localizarlo y descubrir dónde se encuentra, porque una vez transcurrido este tiempo, desaparecerá y regresará en una próxima oportunidad.",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1588647572321603776.webp",
+      "author": "yulliana",
+      "date": "2027-01-01T19:58:16.886000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
       "id": "1588427933540946052",
       "type": "announcement",
       "title": "🎆💜 ¡FELIZ AÑO NUEVO, FAMILIA PCA! 🥳",
@@ -380,18 +392,6 @@
       "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1573760980754763797.webp",
       "author": "yulliana",
       "date": "2026-11-21T18:04:16.877000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1569591183280185385",
-      "type": "announcement",
-      "title": "🎱🔥 ¡EL BILLAR LLEGA A POKECRAFT!",
-      "body": "¡El casino tiene una nueva atracción! Pon a prueba tu puntería, reta a tus amigos y demuestra quién manda sobre la mesa. 🏆\n🎮 ¡Ven a descubrirlo y que comience el juego!",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1569591183280185385.webp",
-      "author": "yulliana",
-      "date": "2026-11-10T05:54:59.688000+00:00",
       "url": "",
       "featured": false,
       "pinned": false
