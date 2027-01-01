@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "1588427933540946052",
+      "type": "announcement",
+      "title": "🎆💜 ¡FELIZ AÑO NUEVO, FAMILIA PCA! 🥳",
+      "body": "De parte de todo el equipo de POKECRAFT ADVENTURE, queremos desearles un año lleno de felicidad, salud, éxitos y nuevas oportunidades. ✨\nGracias por cada aventura, cada momento compartido y por seguir siendo parte de esta hermosa comunidad.\nQue este 2027 venga cargado de nuevas experiencias, grandes sorpresas, eventos y muchísimas aventuras juntos. 🎮\n¡Vamos por un año increíble! Gracias por estar aquí y hacer crecer esta familia.\n¡Los queremos muchísimo! 💜\n🥂 ¡Feliz 2027, entrenadores! 🎇",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1588427933540946052.webp",
+      "author": "yulliana",
+      "date": "2027-01-01T05:25:30.920000+00:00",
+      "url": "",
+      "featured": false,
+      "pinned": false
+    },
+    {
       "id": "1587350545922916573",
       "type": "store",
       "title": "🎉 ¡NUEVAS SKINS POKÉMON DE FIN DE AÑO! ✨",
@@ -380,18 +392,6 @@
       "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1569591183280185385.webp",
       "author": "yulliana",
       "date": "2026-11-10T05:54:59.688000+00:00",
-      "url": "",
-      "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1569589066415087757",
-      "type": "announcement",
-      "title": "🏛️ ¡EL SPAWN DE POKECRAFT YA ESTÁ DISPONIBLE! 🎉",
-      "body": "¡La espera terminó! Nuestro spawn ya se encuentra abierto con nuevas mejoras y muchas sorpresas por descubrir.\n## ✨ ¿Qué encontrarás?\n🗼 Torre de Kanto.\n🛒 Mercado renovado.\n🎰 Casino mejorado.\n🌟 ¡Y muchas novedades más!\nExplora cada rincón, descubre las mejoras y disfruta de esta nueva experiencia en Pokecraft.",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1569589066415087757.webp",
-      "author": "yulliana",
-      "date": "2026-11-10T05:46:34.988000+00:00",
       "url": "",
       "featured": false,
       "pinned": false
