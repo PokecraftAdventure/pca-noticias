@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "1588761541597995088",
+      "type": "store",
+      "title": "ALAS DE MEDIA NOCHE",
+      "body": "## 🎁 ¿Dónde conseguirlas?\nPodrás obtener este exclusivo set en el **ASCENSION PASS**, siguiendo el camino **Prestige**",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1588761541597995088.webp",
+      "author": "yulliana",
+      "date": "2027-01-02T03:31:09.279000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
+      "id": "1588761435763118144",
+      "type": "store",
+      "title": "🛡️✨ ARMADURA POKÉMON DEL MES ✨🛡️ (ASCENSION PASS)",
+      "body": "## 🎁 ¿Dónde conseguirla?\nPodrás obtener este exclusivo set en el **ASCENSION PASS**, siguiendo el camino **Prestige**.\n<:2827derpcharmander:1532192981765853336> ¡Equípate con el estilo de REGICE y demuestra tu progreso mientras desbloqueas las recompensas del pase!",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1588761435763118144.webp",
+      "author": "yulliana",
+      "date": "2027-01-02T03:30:44.046000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
+      "id": "1588761215658885130",
+      "type": "store",
+      "title": "🛡️✨ ARMADURA POKÉMON DEL MES (RANGOS)✨🛡️",
+      "body": "## 🎁 ¿Dónde conseguirla?\nPodrás obtener este exclusivo set en **RANGOS MENSUALES**.",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1588761215658885130.webp",
+      "author": "yulliana",
+      "date": "2027-01-02T03:29:51.569000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
+      "id": "1588761015133409290",
+      "type": "store",
+      "title": "ARTEFACTO DEL MES (RANGOS)",
+      "body": "## ¿QUÉ ES?\n**Garras de excavación:** Incrementa el nivel de minado base a piedra, Incrementa la velocidad de minado\n## ¿DONDE LO ENCONTRARAS?\nEn los **RANGOS MENSUALES**",
+      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1588761015133409290.webp",
+      "author": "yulliana",
+      "date": "2027-01-02T03:29:03.760000+00:00",
+      "url": "",
+      "featured": true,
+      "pinned": false
+    },
+    {
       "id": "1588647572321603776",
       "type": "announcement",
       "title": "❄️ ¡MISIÓN DEL GUARDIÁN DE HIELO COMPLETADA! ❄️",
@@ -253,18 +301,6 @@
       "pinned": false
     },
     {
-      "id": "1577761686704627792",
-      "type": "store",
-      "title": "ALAS DE SANTA",
-      "body": "## 🎁 ¿Dónde conseguirlas?\nPodrás obtener este exclusivo set en el **ASCENSION PASS, siguiendo el camino **Prestige**",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577761686704627792.webp",
-      "author": "yulliana",
-      "date": "2026-12-02T19:01:39.505000+00:00",
-      "url": "",
-      "featured": true,
-      "pinned": false
-    },
-    {
       "id": "1577761045211127919",
       "type": "announcement",
       "title": "🎅🎄 ¡LA MAGIA DE LA NAVIDAD HA LLEGADO! 🎄✨",
@@ -274,42 +310,6 @@
       "date": "2026-12-02T18:59:06.561000+00:00",
       "url": "",
       "featured": false,
-      "pinned": false
-    },
-    {
-      "id": "1577746956858564698",
-      "type": "store",
-      "title": "🛡️✨ ARMADURA POKÉMON DEL MES ✨🛡️ (ASCENSION PASS)",
-      "body": "## ❄️ ⛄ ¿Qué incluye?\n🛡️ Armadura de GLACEON\n🔸 Casco\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n🔸 Pechera\n🛡️ Armadura: +8\n💪 Dureza de armadura: +2.5\n🔸 Pantalones\n🛡️ Armadura: +6\n💪 Dureza de armadura: +2.5\n🔸 Botas\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n## 🎁 ¿Dónde conseguirla?\nPodrás obtener este exclusivo set en el **ASCENSION PASS**, siguiendo el camino **Prestige**.\n<:2827derpcharmander:1532192981765853336> ¡Equípate con el estilo de GLACEON y demuestra tu progreso mientras desbloqueas las recompensas del pase!",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577746956858564698.webp",
-      "author": "yulliana",
-      "date": "2026-12-02T18:03:07.636000+00:00",
-      "url": "",
-      "featured": true,
-      "pinned": false
-    },
-    {
-      "id": "1577746682786087098",
-      "type": "store",
-      "title": "🛡️✨ ARMADURA POKÉMON DEL MES (RANGOS)✨🛡️",
-      "body": "## ❄️ ⛄ : ¿Qué incluye?\n🛡️ Armadura de GLACEON SHYNY\n🔸 Casco\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n🔸 Pechera\n🛡️ Armadura: +8\n💪 Dureza de armadura: +2.5\n🔸 Pantalones\n🛡️ Armadura: +6\n💪 Dureza de armadura: +2.5\n🔸 Botas\n🛡️ Armadura: +3\n💪 Dureza de armadura: +2.5\n## 🎁 ¿Dónde conseguirla?\nPodrás obtener este exclusivo set en **RANGOS MENSUALES**.",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577746682786087098.webp",
-      "author": "yulliana",
-      "date": "2026-12-02T18:02:02.292000+00:00",
-      "url": "",
-      "featured": true,
-      "pinned": false
-    },
-    {
-      "id": "1577746436257226813",
-      "type": "store",
-      "title": "ARTEFACTO DEL MES (RANGOS)",
-      "body": "## ¿QUÉ ES?\n**Calentador de Picos:** Funde automáticamente los minerales minados\n## ¿DONDE LO ENCONTRARAS?\nEn los **RANGOS MENSUALES**",
-      "image": "https://raw.githubusercontent.com/PokecraftAdventure/pca-noticias/main/images/1577746436257226813.webp",
-      "author": "yulliana",
-      "date": "2026-12-02T18:01:03.515000+00:00",
-      "url": "",
-      "featured": true,
       "pinned": false
     },
     {
